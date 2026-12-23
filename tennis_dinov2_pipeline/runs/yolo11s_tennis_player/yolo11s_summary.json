@@ -1,0 +1,15 @@
+{
+  "run_dir": "D:\\real_video_project\\tennis_dinov2_pipeline\\runs\\yolo11s_tennis_player",
+  "best_weights": "D:\\real_video_project\\tennis_dinov2_pipeline\\runs\\yolo11s_tennis_player\\weights\\best.pt",
+  "last_weights": "D:\\real_video_project\\tennis_dinov2_pipeline\\runs\\yolo11s_tennis_player\\weights\\last.pt",
+  "tensorboard_dir": "D:\\real_video_project\\tennis_dinov2_pipeline\\runs\\yolo11s_tennis_player",
+  "summary_plot": "D:\\real_video_project\\tennis_dinov2_pipeline\\runs\\yolo11s_tennis_player\\yolo11s_training_summary.png",
+  "epochs_completed": 50,
+  "elapsed_sec": 705.6,
+  "best_epoch": 48,
+  "best_precision": 0.9667,
+  "best_recall": 0.9696,
+  "best_f1": 0.9681,
+  "best_mAP50": 0.9753,
+  "best_mAP50_95": 0.8639
+}

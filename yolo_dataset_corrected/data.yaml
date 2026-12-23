@@ -1,0 +1,8 @@
+path: D:/real_video_project/yolo_dataset_corrected
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names:
+  0: player
+  1: active_player

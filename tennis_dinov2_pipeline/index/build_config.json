@@ -1,0 +1,14 @@
+{
+  "clips_dir": "D:\\real_video_project\\tennis_dinov2_pipeline\\clips",
+  "index_dir": "D:\\real_video_project\\tennis_dinov2_pipeline\\index",
+  "yolo_weights": "D:\\real_video_project\\tennis_dinov2_pipeline\\yolo11n.pt",
+  "embed_model_name": "facebook/dinov2-small",
+  "sample_fps": 2.0,
+  "resize_to": 224,
+  "yolo_conf": 0.25,
+  "device_used": "cuda",
+  "sampled_frames": 3611,
+  "index_rows": 20651,
+  "index_videos": 50,
+  "built_at": "2026-12-08T22:38:08"
+}

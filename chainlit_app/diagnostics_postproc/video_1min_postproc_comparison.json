@@ -1,0 +1,146 @@
+{
+  "media_type": "video",
+  "input_path": "D:\\real_video_project\\chainlit_app\\uploads\\1796643974_753d8c_video_1min.mp4",
+  "report_path": "D:\\real_video_project\\chainlit_app\\diagnostics_postproc\\video_1min_postproc_comparison.json",
+  "shared_settings": {
+    "model_path": "D:\\real_video_project\\runs\\yolov8n_tennis_corrected_v1\\weights\\best.pt",
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.6,
+    "agnostic_nms": true
+  },
+  "postproc_rules": {
+    "stage1": "Suppress pairs with IoU > 0.50 or IoMin >= 0.55; keep full-body box if area >= 1.35x nested box.",
+    "stage2": "Wide-court broadcast check (symmetric sidelines + far/near horizontal court lines) -> filter back-wall, bottom-edge, and outer-sideline FPs.",
+    "stage3": "Preserve predicted player / active_player classes without forced active count or top-2 truncation."
+  },
+  "baseline": {
+    "output_path": "D:\\real_video_project\\chainlit_app\\diagnostics_postproc\\video_1min_baseline.mp4",
+    "frames_processed": 1799,
+    "fps": 29.967,
+    "width": 640,
+    "height": 360,
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.6,
+    "agnostic_nms": true,
+    "postproc": false,
+    "duration_sec": 60.03,
+    "total_detections": 2934,
+    "class_counts": {
+      "player": 1647,
+      "active_player": 1287
+    },
+    "frames_with_2plus_detections": 946,
+    "zero_det_frames": 290,
+    "one_det_frames": 563,
+    "two_det_frames": 574,
+    "three_plus_frames": 372,
+    "excess_detections_over_2": 479,
+    "duplicate_overlap_frames_iou50": 38,
+    "total_duplicate_pairs_iou50": 41,
+    "nested_overlap_frames_iomin55": 78,
+    "total_nested_pairs_iomin55": 91,
+    "multi_active_frames": 394,
+    "wide_court_frames": 905,
+    "non_wide_frames": 894,
+    "wide_frame_box_hist": {
+      "0": 73,
+      "1": 246,
+      "2": 389,
+      "3+": 197
+    },
+    "non_wide_frame_box_hist": {
+      "0": 217,
+      "1": 317,
+      "2": 185,
+      "3+": 175
+    },
+    "stage1_suppressed": 0,
+    "stage1_swapped_to_larger": 0,
+    "stage1_class_mismatch": 0,
+    "stage2_dropped_total": 0,
+    "stage2_dropped_reasons": {
+      "above_far_baseline": 0,
+      "bottom_edge_personnel": 0,
+      "outer_sideline": 0
+    },
+    "mean_conf_player": 0.53,
+    "mean_conf_active": 0.554,
+    "elapsed_sec": 89.91,
+    "avg_fps": 20.01,
+    "device": "CUDA:0 (NVIDIA GeForce RTX 2050)"
+  },
+  "postproc": {
+    "output_path": "D:\\real_video_project\\chainlit_app\\diagnostics_postproc\\video_1min_postproc.mp4",
+    "frames_processed": 1799,
+    "fps": 29.967,
+    "width": 640,
+    "height": 360,
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.6,
+    "agnostic_nms": true,
+    "postproc": true,
+    "duration_sec": 60.03,
+    "total_detections": 2304,
+    "class_counts": {
+      "player": 1426,
+      "active_player": 878
+    },
+    "frames_with_2plus_detections": 609,
+    "zero_det_frames": 337,
+    "one_det_frames": 853,
+    "two_det_frames": 436,
+    "three_plus_frames": 173,
+    "excess_detections_over_2": 233,
+    "duplicate_overlap_frames_iou50": 0,
+    "total_duplicate_pairs_iou50": 0,
+    "nested_overlap_frames_iomin55": 0,
+    "total_nested_pairs_iomin55": 0,
+    "multi_active_frames": 174,
+    "wide_court_frames": 905,
+    "non_wide_frames": 894,
+    "wide_frame_box_hist": {
+      "0": 120,
+      "1": 527,
+      "2": 253,
+      "3+": 5
+    },
+    "non_wide_frame_box_hist": {
+      "0": 217,
+      "1": 326,
+      "2": 183,
+      "3+": 168
+    },
+    "stage1_suppressed": 87,
+    "stage1_swapped_to_larger": 12,
+    "stage1_class_mismatch": 5,
+    "stage2_dropped_total": 543,
+    "stage2_dropped_reasons": {
+      "above_far_baseline": 143,
+      "bottom_edge_personnel": 393,
+      "outer_sideline": 7
+    },
+    "mean_conf_player": 0.544,
+    "mean_conf_active": 0.566,
+    "elapsed_sec": 59.91,
+    "avg_fps": 30.03,
+    "device": "CUDA:0 (NVIDIA GeForce RTX 2050)"
+  },
+  "deltas_postproc_minus_baseline": {
+    "total_detections": -630,
+    "player": -221,
+    "active_player": -409,
+    "zero_det_frames": 47,
+    "one_det_frames": 290,
+    "two_det_frames": -138,
+    "three_plus_frames": -199,
+    "wide_court_3plus_frames": -192,
+    "excess_detections_over_2": -246,
+    "duplicate_overlap_frames_iou50": -38,
+    "total_duplicate_pairs_iou50": -41,
+    "nested_overlap_frames_iomin55": -78,
+    "multi_active_frames": -220
+  }
+}

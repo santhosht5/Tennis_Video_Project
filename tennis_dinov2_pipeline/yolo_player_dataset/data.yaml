@@ -1,0 +1,6 @@
+path: D:/real_video_project/tennis_dinov2_pipeline/yolo_player_dataset
+train: images/train
+val: images/val
+nc: 1
+names:
+  0: player

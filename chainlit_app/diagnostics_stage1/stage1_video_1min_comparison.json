@@ -1,0 +1,91 @@
+{
+  "media_type": "video",
+  "input_path": "C:\\Users\\santh\\Downloads\\video_1min.mp4",
+  "report_path": "D:\\real_video_project\\chainlit_app\\diagnostics_stage1\\stage1_video_1min_comparison.json",
+  "shared_settings": {
+    "model_path": "D:\\real_video_project\\runs\\yolov8n_tennis_corrected_v1\\weights\\best.pt",
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.6
+  },
+  "metric_notes": {
+    "missed_detections_proxy": "zero_det_frames (0 boxes) and one_det_frames (1 box on 2-player court) for unlabeled videos.",
+    "duplicate_boxes": "overlapping box pairs in the same frame with IoU >= 0.50.",
+    "false_positives_proxy": "three_plus_frames (>=3 boxes) and excess_detections_over_2 (extra boxes beyond 2 per frame) for unlabeled videos."
+  },
+  "agnostic_nms_false": {
+    "output_path": "D:\\real_video_project\\chainlit_app\\diagnostics_stage1\\stage1_video_1min_agn_false.mp4",
+    "frames_processed": 1799,
+    "fps": 29.967,
+    "width": 640,
+    "height": 360,
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.6,
+    "agnostic_nms": false,
+    "duration_sec": 60.03,
+    "total_detections": 3068,
+    "class_counts": {
+      "player": 1711,
+      "active_player": 1357
+    },
+    "frames_with_2plus_detections": 969,
+    "zero_det_frames": 290,
+    "one_det_frames": 540,
+    "two_det_frames": 547,
+    "three_plus_frames": 422,
+    "excess_detections_over_2": 590,
+    "duplicate_overlap_frames_iou50": 164,
+    "total_duplicate_pairs_iou50": 177,
+    "multi_active_frames": 435,
+    "mean_conf_player": 0.525,
+    "mean_conf_active": 0.545,
+    "elapsed_sec": 54.96,
+    "avg_fps": 32.73,
+    "device": "CUDA:0 (NVIDIA GeForce RTX 2050)"
+  },
+  "agnostic_nms_true": {
+    "output_path": "D:\\real_video_project\\chainlit_app\\diagnostics_stage1\\stage1_video_1min_agn_true.mp4",
+    "frames_processed": 1799,
+    "fps": 29.967,
+    "width": 640,
+    "height": 360,
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.6,
+    "agnostic_nms": true,
+    "duration_sec": 60.03,
+    "total_detections": 2934,
+    "class_counts": {
+      "player": 1647,
+      "active_player": 1287
+    },
+    "frames_with_2plus_detections": 946,
+    "zero_det_frames": 290,
+    "one_det_frames": 563,
+    "two_det_frames": 574,
+    "three_plus_frames": 372,
+    "excess_detections_over_2": 479,
+    "duplicate_overlap_frames_iou50": 38,
+    "total_duplicate_pairs_iou50": 41,
+    "multi_active_frames": 394,
+    "mean_conf_player": 0.53,
+    "mean_conf_active": 0.554,
+    "elapsed_sec": 30.66,
+    "avg_fps": 58.67,
+    "device": "CUDA:0 (NVIDIA GeForce RTX 2050)"
+  },
+  "deltas_true_minus_false": {
+    "total_detections": -134,
+    "player": -64,
+    "active_player": -70,
+    "zero_det_frames": 0,
+    "one_det_frames": 23,
+    "two_det_frames": 27,
+    "three_plus_frames": -50,
+    "excess_detections_over_2": -111,
+    "duplicate_overlap_frames_iou50": -126,
+    "total_duplicate_pairs_iou50": -136,
+    "multi_active_frames": -41
+  }
+}

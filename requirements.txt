@@ -1,0 +1,22 @@
+# Core deep learning & vision
+torch>=2.7.0
+torchvision>=0.22.0
+ultralytics>=8.4.0
+transformers>=5.0.0
+opencv-python>=4.10.0
+numpy>=2.0.0
+pillow>=10.0.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+
+# Video utilities & clip ingestion
+imageio-ffmpeg>=0.8.0
+static-ffmpeg>=2.7
+yt-dlp>=2025.1.1
+
+# Web UIs (Chainlit & Streamlit)
+streamlit>=1.40.0
+chainlit>=2.12.0
+# Pin OpenTelemetry <1.46.0 for traceloop-sdk / literalai compatibility with Chainlit 2.12
+opentelemetry-api==1.45.0
+opentelemetry-sdk==1.45.0

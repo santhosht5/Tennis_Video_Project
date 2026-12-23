@@ -1,0 +1,28 @@
+{
+  "teacher_yolo": "D:\\real_video_project\\tennis_dinov2_pipeline\\yolo11x.pt",
+  "teacher_head": "D:\\real_video_project\\tennis_dinov2_pipeline\\models\\dinov2_player_head.pt",
+  "sample_fps": 2.0,
+  "yolo_imgsz": 832,
+  "yolo_conf": 0.2,
+  "player_prob_threshold": 0.3,
+  "train_clips": 56,
+  "val_clips": 14,
+  "train_exported_frames": 1193,
+  "val_exported_frames": 357,
+  "total_exported_frames": 1550,
+  "splits": {
+    "train": {
+      "pos_2p_frames": 1167,
+      "neg_0p_frames": 26,
+      "total_exported_frames": 1193,
+      "boxes": 2334
+    },
+    "val": {
+      "pos_2p_frames": 345,
+      "neg_0p_frames": 12,
+      "total_exported_frames": 357,
+      "boxes": 690
+    }
+  },
+  "elapsed_sec": 133.5
+}
